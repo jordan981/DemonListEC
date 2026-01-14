@@ -2,7 +2,7 @@
     "id": "912",
     "name": "name",
     "subtitle": "optional",
-    "description": "description",
+    "description": "description", /* pendiente */
     "publisher": "publisher",
     "creators": ["creator 1", "creator 2"],
     "verifier": "verifier",
